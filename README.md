@@ -6,6 +6,7 @@
 **Founder of AD STUDIO · Building fast, native, ad-free tools & Arabic AI systems from Egypt (UTC+2)**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-dev.ad--studios.site-FF334B?style=for-the-badge&labelColor=161012&logo=googlechrome&logoColor=FF334B)](https://dev.ad-studios.site)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-adstudios-1E0D11?style=for-the-badge&logo=linkedin&logoColor=FF334B)](https://www.linkedin.com/in/adstudios)
 [![Email](https://img.shields.io/badge/Email-aboelsid00@gmail.com-1E0D11?style=for-the-badge&logo=gmail&logoColor=FF334B)](mailto:aboelsid00@gmail.com)
 [![Discord](https://img.shields.io/badge/Discord-ad__studios2-2D141A?style=for-the-badge&logo=discord&logoColor=FF334B)](https://discord.com)
 
