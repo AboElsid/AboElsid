@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg?v=2" alt="Sayed Ahmed · Dr.AD - AD STUDIO" width="100%" />
+<img src="https://raw.githubusercontent.com/AboElsid/AboElsid/main/assets/banner.svg?v=2" alt="Sayed Ahmed · Dr.AD - AD STUDIO" width="100%" />
 
 <br /><br />
 
